@@ -1889,6 +1889,23 @@
         "display": "block",
         "border-radius": "12px"
       }
+    },
+    {
+      "id": "gallery-batch-1796558802751-1",
+      "page": "/works",
+      "parentSelector": "[data-editor-gallery-id=\"gallery-1785221332570\"]",
+      "insertPosition": "end",
+      "kind": "image",
+      "src": "/images/editor/batch-1796558802751-1-----.webp",
+      "srcMobile": "/images/editor/batch-1796558802751-1------mobile.webp",
+      "alt": "阴阳师季",
+      "styles": {
+        "width": "100%",
+        "aspect-ratio": "16 / 9",
+        "object-fit": "cover",
+        "display": "block",
+        "border-radius": "12px"
+      }
     }
   ],
   "pages": [],
@@ -1935,10 +1952,11 @@
       "gallery-batch-1792761073694-1",
       "gallery-batch-1794492590095-1",
       "gallery-batch-1791727632387-2",
-      "gallery-batch-1789618536204-6",
+      "gallery-batch-1796558802751-1",
       "gallery-batch-1786374510950-1",
-      "gallery-batch-1791727662090-1",
+      "gallery-batch-1789618536204-6",
       "gallery-batch-1785635796347-1",
+      "gallery-batch-1791727662090-1",
       "gallery-batch-1791727632387-1",
       "gallery-batch-1785635796347-11",
       "gallery-batch-1785635796347-4",
